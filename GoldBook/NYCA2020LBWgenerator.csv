@@ -1,0 +1,25 @@
+LINE,Owner,Station,Zone,PTID,Town,Closest Airport,IATA Code,Capacity
+R1077,"Canandaigua Power Partners, LLC",Canandaigua Wind Power,C,323617,Avoca,Elmira/Corning Regional Airport (ELM),ELM,125.0
+R1078,Canastota Windpower LLC,Fenner Wind Power,C,24204,Fenner,Syracuse Hancock International Airport (SYR),SYR,30.0
+R1116,"Consolidated Edison Energy, Inc.",Munnsville Wind Power,E,323609,Bouckville,Syracuse Hancock International Airport (SYR),SYR,34.5
+R1141,EDF Renewable Energy,Copenhagen Wind Farm,E,323753,Copenhagen,Watertown International Airport (ART),ART,79.9
+R1142,EDP Renewables NA,Arkwright Summit Wind Farm,A,323751,Arkwright,Chautauqua County-Jamestown Airport (JHW),JHW,78.4
+R1322,"Erie Wind, LLC",Erie Wind,A,323693,Lackawanna,Buffalo Niagara International Airport (BUF),BUF,15.0
+R1331,"Flat Rock Windpower II, LLC",Maple Ridge Wind 2,E,323611,Lowville,Watertown International Airport (ART),ART,90.8
+R1332,"Flat Rock Windpower, LLC",Maple Ridge Wind 1,E,323574,Lowville,Watertown International Airport (ART),ART,231.0
+R1341,Hardscrabble Wind Power LLC,Hardscrabble Wind,E,323673,Fairfield,Syracuse Hancock International Airport (SYR),SYR,74.0
+R1349,Howard Wind LLC,Howard Wind,C,323690,Howard,Elmira/Corning Regional Airport (ELM),ELM,55.4
+R1365,Jericho Rise Wind Farm LLC,Jericho Rise Wind Farm,D,323719,Chateaugay,Plattsburgh International Airport (PBG),PBG,77.7
+R1438,"Madison Windpower, LLC",Madison Wind Power,E,24146,Madison,Syracuse Hancock International Airport (SYR),SYR,11.6
+R1439,Marble River LLC,Marble River Wind,D,323696,Ellenburg,Plattsburgh International Airport (PBG),PBG,215.2
+R1440,Marsh Hill Energy LLC,Marsh Hill Wind Farm,C,323713,Jasper,Elmira/Corning Regional Airport (ELM),ELM,16.2
+R1626,"Niagara Wind Power, LLC",Steel Wind,A,323596,Lackawanna,Buffalo Niagara International Airport (BUF),BUF,20.0
+R1629,"Noble Altona Windpark, LLC",Altona Wind Power,D,323606,Altona,Plattsburgh International Airport (PBG),PBG,97.5
+R1630,"Noble Bliss Windpark, LLC",Bliss Wind Power,A,323608,Bliss,Greater Rochester International Airport (ROC),ROC,100.5
+R1631,"Noble Chateaugay Windpark, LLC",Chateaugay Wind Power,D,323614,Chateaugay,Plattsburgh International Airport (PBG),PBG,106.5
+R1632,"Noble Clinton Windpark 1, LLC",Clinton Wind Power,D,323605,Clinton,Syracuse Hancock International Airport (SYR),SYR,100.5
+R1633,"Noble Ellenburg Windpark, LLC",Ellenburg Wind Power,D,323604,Ellenburg,Plattsburgh International Airport (PBG),PBG,81.0
+R1634,"Noble Wethersfield Windpark, LLC",Wethersfield Wind Power,C,323626,Wethersfield,Greater Rochester International Airport (ROC),ROC,126.0
+R1690,Sheldon Energy LLC,High Sheldon Wind Farm,C,323625,Sheldon,Buffalo Niagara International Airport (BUF),BUF,118.1
+R1694,Stony Creek Energy LLC,Orangeville Wind Farm,C,323706,Orangeville,Greater Rochester International Airport (ROC),ROC,93.9
+R1698,Western New York Wind Corp.,Western NY Wind Power,B,24143,Wethersfield,Greater Rochester International Airport (ROC),ROC,6.6

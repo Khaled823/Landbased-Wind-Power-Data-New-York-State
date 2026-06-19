@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you using this, please cite it as below."
+type: software
+title: "Validating Wind Power Forecasts Against NYISO Actual Generation: A Multi-Year Analysis for New York State"
+abstract: >-
+  A Python pipeline for modeling hourly land-based wind power generation
+  in New York State using NASA POWER wind speed data and NYISO Gold Book
+  generator fleet information. Compares modeled forecasts against actual
+  NYISO wind production data across multiple years (2020-2025).
+authors:
+  - family-names: Khaled Bin
+    given-names: Walid
+version: 1.0.0
+date-released: 2025-06-19
+license: MIT
+url: "https://github.com/Khaled823/Landbased-Wind-Power-Data-New-York-State"
+keywords:
+  - wind power
+  - land-based wind
+  - NYISO
+  - NASA POWER
+  - energy forecasting
+  - New York State
+  - operational energy adequacy
+  - electricity market
+references:
+  - type: report
+    title: "Land-Based Wind and Solar Resource Assessment for NYISO"
+    authors:
+      - name: DNV
+    year: 2023
+    url: "https://www.nyiso.com/documents/20142/41314645/06_10430908%20DNV%20LBW%20and%20Solar%20Presentation%20for%20NYISO.pdf"
+    number: "10430908"
+  - type: data
+    title: "Gold Book - Load & Capacity Data"
+    authors:
+      - name: NYISO
+    url: "https://www.nyiso.com/load-capacity-data-report-gold-book-"
+  - type: data
+    title: "POWER - Prediction Of Worldwide Energy Resources, Hourly 2.0 API"
+    authors:
+      - name: "NASA Langley Research Center"
+    url: "https://power.larc.nasa.gov/data-access-viewer/"
+    notes: >-
+      Funded through the NASA Earth Science Division.
+      Parameters: WS50M (wind speed at 50 m), community: RE (Renewable Energy),
+      temporal resolution: hourly, time standard: UTC.
+      Data accessed: 2025/06/19.
+      Referencing: https://power.larc.nasa.gov/docs/referencing/
